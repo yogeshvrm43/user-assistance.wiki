@@ -1,8 +1,10 @@
 # Table of content
-1. [Title](#Title)
-2. [Subtitle](##Subtitle)
-# Title
+1. [Title](#Title1)
+2. [Title](#Title2)
+# Title1
 Adding "#" before the statement makes it the main title
+
+# Title2
 
 ## Subtitle
 Adding "##" before the statement with smaller font as subtitle.
