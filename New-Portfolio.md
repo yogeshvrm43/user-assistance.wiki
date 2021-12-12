@@ -1,6 +1,6 @@
 # Table of content
-[Overview of the story](#Overview-of-the-story)
-[Another test for Documentation](#Another-test-for-Documentation)
+1. [Overview of the story](#Overview-of-the-story)
+2. [Another test for Documentation](#Another-test-for-Documentation)
 
 # Overview of the story
 This is to test my knowledge so far
