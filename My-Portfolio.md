@@ -7,7 +7,7 @@ Adding "#" before the statement makes it the main title
 # Title2
 
 ## Subtitle
-Adding "##" before the statement with smaller font as subtitle.
+Adding "##" before the statement, output would be smaller font subtitle.
 
 |Column1|Column2|Column3|
 --- | --- | ---
