@@ -14,3 +14,7 @@ This is to test my knowledge so far
 ---|---|---|---
 |Yogesh Verma| 16/03/1994|3.5 Years|Akka Technologies|
 
+![DBS](https://github.com/yogeshvrm43/user-assistance/blob/main/DBS2.jpg)
+
+[yogeshvrm43@gmail.com](mailto:yogeshvrm43@gmail.com)
+
